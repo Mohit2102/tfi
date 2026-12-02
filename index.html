@@ -733,6 +733,25 @@
   .ov-t { font-size:4.4rem; margin:0; white-space:nowrap; }
   .tl { margin-top:3.5rem !important; }
   .cd { min-height:15rem !important; }
+
+  .tl.plain::before { display:none; }
+  .tl.plain { margin-top:2.4rem !important; }
+  .tl.plain .nd { width:5.4rem; height:5.4rem; }
+  .tl.plain .nd svg { width:2.8rem; height:2.8rem; stroke-width:1.8; }
+  .tl.plain .cd { min-height:11.5rem !important; margin-top:1.4rem; }
+  .wl .logo { margin-bottom:1.8rem; }
+  .wl .logo img { height:6rem; }
+  .wl .logo b { font-size:2.8rem; }
+  .wl h2 { font-size:3.7rem; margin:0; }
+  .wl h2 span { display:block; }
+  .pan h2 { margin-top:0; }
+  .stmt { margin-top:2.4rem; padding-left:1.8rem; border-left:4px solid var(--gold); font:italic 800 2.6rem/1.1 var(--display); text-transform:uppercase; }
+  .stmt p { margin-top:.4rem; font:500 1.5rem/1.4 var(--b); text-transform:none; color:var(--muted); }
+  .tl.plain .tc { display:flex; flex-direction:column; }
+  .tl.plain .cd { flex:1; }
+  .tl.plain .cd h3 { font-size:1.85rem; }
+  .wl h2 { font-size:3.4rem !important; }
+  .wl .stmt { margin-top:1.8rem; }
 </style>
 </head>
 <body>
@@ -804,15 +823,26 @@
 <main class="deck" id="deck">
 
   <!-- 01 · Introduction -->
-  <section class="slide" data-title="Our process">
-    <div class="wrap ov">
+  <section class="slide" data-title="Welcome">
+    <div class="wrap wl">
       <div class="logo a left" style="--d:.1s"><img src="Time%20to%20Fit%20India%20Gold%20Emblem.png" alt="Time To Fit India logo" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='logo/logo.webp'}else{this.remove()}" /><b>Time To <em>Fit</em> India</b></div>
-      <h2 class="ov-t a up" style="--d:.25s">Our <span class="shine">5-stage</span> fitness process</h2>
-      <div class="tl"><div class="tc a up" style="--d:0.5s"><span class="nd">01</span><div class="cd"><h3>Understand</h3><p>Personal details, lifestyle, readiness, health and goals.</p></div></div><div class="tc a up" style="--d:0.62s"><span class="nd">02</span><div class="cd"><h3>Assess</h3><p>Body, cardio, strength, mobility and posture.</p></div></div><div class="tc a up" style="--d:0.74s"><span class="nd">03</span><div class="cd"><h3>Plan</h3><p>Review findings, set priorities, build workouts and nutrition.</p></div></div><div class="tc a up" style="--d:0.86s"><span class="nd">04</span><div class="cd"><h3>Train</h3><p>Check-in, activation, training, core and cool-down.</p></div></div><div class="tc a up last" style="--d:0.98s"><span class="nd">05</span><div class="cd"><h3>Progress</h3><p>Track, reassess, review, adjust and set new goals.</p></div></div></div>
+      <h2 class="a up" style="--d:.25s"><span>A smarter approach to fitness.</span><span class="shine">A stronger foundation for life.</span></h2>
+      <div class="tl plain"><div class="tc a up" style="--d:0.45s"><span class="nd ic"><svg class="v-ico"><use href="#ic-dumb" /></svg></span><div class="cd"><h3>Smart &amp; Structured Exercise</h3><p>Build strength and improve physical fitness.</p></div></div><div class="tc a up" style="--d:0.57s"><span class="nd ic"><svg class="v-ico"><use href="#ic-plate" /></svg></span><div class="cd"><h3>Personalised Nutrition</h3><p>Fuel your body with balanced nutrition.</p></div></div><div class="tc a up" style="--d:0.69s"><span class="nd ic"><svg class="v-ico"><use href="#ic-drop" /></svg></span><div class="cd"><h3>Smart Hydration</h3><p>Maintain healthy hydration habits.</p></div></div><div class="tc a up" style="--d:0.81s"><span class="nd ic"><svg class="v-ico"><use href="#ic-moon" /></svg></span><div class="cd"><h3>Quality Rest &amp; Sleep</h3><p>Recharge your body and restore energy.</p></div></div><div class="tc a up" style="--d:0.93s"><span class="nd ic"><svg class="v-ico"><use href="#ic-refresh" /></svg></span><div class="cd"><h3>Planned Recovery</h3><p>Recover, adapt and grow stronger.</p></div></div></div>
+      <div class="stmt a up" style="--d:1.1s">Fitness is more than just exercise.<p>It’s about how you train, eat, hydrate, rest and recover.</p></div>
     </div>
   </section>
 
-  <!-- 02 · What are you looking to achieve? -->
+  <section class="slide" data-title="Your goals">
+    <div class="wrap st">
+      <div class="pan a left" style="--d:.15s">
+        <h2>What are you looking to achieve?</h2>
+        <p>Your goals. Our guidance. Your progress.</p>
+        <div class="art"><svg class="v-ico"><use href="#ic-target" /></svg></div>
+      </div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Weight Management &amp; Fat Loss</h3><p>Work towards a healthier body weight.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Muscle Building &amp; Strength Development</h3><p>Build muscle and develop strength.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Improving Cardiovascular Fitness</h3><p>Strengthen your heart and improve stamina.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Body Recomposition</h3><p>Reduce body fat and build lean muscle.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Overall Health &amp; Physical Fitness</h3><p>Improve mobility, flexibility and well-being.</p></div></li></ol>
+    </div>
+  </section>
+
   <section class="slide" data-title="One team">
     <div class="team-bg"><i></i><i></i><i></i></div>
     <div class="ghost"></div>
@@ -849,6 +879,14 @@
         </div>
       </div>
       <div class="band a up" style="--d:1.4s"><svg class="v-ico"><use href="#ic-spark" /></svg><span>Together, we make <span class="y">progress possible.</span></span></div>
+    </div>
+  </section>
+
+  <!-- 02 · What are you looking to achieve? -->
+  <section class="slide" data-title="Our process">
+    <div class="wrap ov">
+      <h2 class="ov-t a up" style="--d:.25s">Our <span class="shine">5-stage</span> fitness process</h2>
+      <div class="tl"><div class="tc a up" style="--d:0.5s"><span class="nd">01</span><div class="cd"><h3>Understand</h3><p>Personal details, lifestyle, readiness, health and goals.</p></div></div><div class="tc a up" style="--d:0.62s"><span class="nd">02</span><div class="cd"><h3>Assess</h3><p>Body, cardio, strength, mobility and posture.</p></div></div><div class="tc a up" style="--d:0.74s"><span class="nd">03</span><div class="cd"><h3>Plan</h3><p>Review findings, set priorities, build workouts and nutrition.</p></div></div><div class="tc a up" style="--d:0.86s"><span class="nd">04</span><div class="cd"><h3>Train</h3><p>Check-in, activation, training, core and cool-down.</p></div></div><div class="tc a up last" style="--d:0.98s"><span class="nd">05</span><div class="cd"><h3>Progress</h3><p>Track, reassess, review, adjust and set new goals.</p></div></div></div>
     </div>
   </section>
 
