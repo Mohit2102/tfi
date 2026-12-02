@@ -649,6 +649,90 @@
   .sp-backbtn:hover { background: var(--c); color: #0b0c0e; }
   .sp-plan b svg { width: 2.5rem; height: 2.5rem; stroke-width: 2.2; }
   @media (max-aspect-ratio: 1/1) { .sp-plans, .sp-areas { grid-template-columns: 1fr; } }
+
+  /* ================= PROFESSIONAL THEME (overrides) ================= */
+  :root { --bg:#0c0d0f; --surface:#14161a; --text:#f2f2ee; --muted:#9ca0a8; --line:rgba(255,255,255,.13); }
+  body { background:#0c0d0f !important; }
+  body::before, body::after, #fx, .glow-orb, .ghost { display:none !important; }
+  h1, h2, h3, h4 { letter-spacing:.005em; }
+  .shine { background:none !important; -webkit-text-fill-color:currentColor !important; color:var(--gold) !important; animation:none !important; text-shadow:none !important; }
+  .eyebrow { padding:0 !important; gap:1rem; font-size:1.05rem; letter-spacing:.26em; color:var(--gold) !important; font-style:normal; margin-bottom:1.6rem; }
+  .eyebrow::before { width:3rem; height:2px; background:var(--gold); transform:none; }
+  .eyebrow::after { display:none !important; }
+  .eyebrow b { color:var(--muted); border-left:1px solid var(--line); padding-left:1rem; font-weight:600; }
+  .sub { color:var(--gold); }
+  .lead { color:#c9ccd1; }
+
+  .item, .item:nth-child(even) { background:none !important; border:0 !important; border-bottom:1px solid var(--line) !important; border-radius:0 !important; padding:1rem 0 !important; box-shadow:none !important; grid-template-columns:4.6rem 1fr auto; }
+  .item:hover { transform:none !important; border-bottom-color:var(--gold) !important; background:linear-gradient(90deg,rgba(255,196,20,.07),transparent 70%) !important; }
+  .item .ic, .item:nth-child(even) .ic { width:4.2rem; height:4.2rem; border-radius:.7rem; color:var(--gold) !important; background:rgba(255,196,20,.06) !important; border:1px solid rgba(255,196,20,.45); box-shadow:none !important; }
+  .item .ic svg { width:2.2rem; height:2.2rem; stroke-width:1.7; }
+  .item h3 { font-size:1.95rem; }
+  .item p { color:var(--muted); }
+  .item .no { -webkit-text-stroke:1px rgba(255,255,255,.28); font-size:2.6rem; }
+  .list-h { color:var(--muted); letter-spacing:.24em; font-size:1.05rem; }
+
+  .band { background:none !important; border-radius:0 !important; border-left:3px solid var(--gold) !important; padding:.5rem 0 .5rem 1.6rem !important; font-size:2rem; box-shadow:none !important; }
+  .band svg { color:var(--gold); }
+  .band .y { color:var(--gold); }
+  .note { color:#7d8189; }
+
+  .viz { background:var(--surface) !important; border:1px solid var(--line) !important; border-radius:.9rem !important; box-shadow:none !important; }
+  .viz .chip { border-radius:.5rem; background:#0c0d0f; border:1px solid var(--line); letter-spacing:.03em; font-weight:700; }
+  .viz .chip.red { border-color:rgba(230,48,39,.55); }
+
+  .goal, .goal:nth-child(even) { background:var(--surface) !important; border:1px solid var(--line) !important; border-top:3px solid var(--gold) !important; border-radius:.9rem !important; }
+  .goal:hover { transform:translateY(-.3rem); box-shadow:none !important; border-color:var(--gold) !important; }
+  .goal span, .goal:nth-child(even) span { background:none !important; border:1px solid rgba(255,196,20,.5); color:var(--gold) !important; box-shadow:none !important; transform:none !important; border-radius:.8rem; }
+  .goal .gn { -webkit-text-stroke:1px rgba(255,255,255,.22); }
+  .proc .goal h3 { color:var(--text); }
+
+  .progress { height:3px; box-shadow:none; background:var(--gold); }
+  .autobar { display:none; }
+  .dots button { border-color:rgba(255,255,255,.4); }
+  .dots button.on { box-shadow:none; background:var(--gold); border-color:var(--gold); }
+  .ctrl button { background:transparent; }
+  .cyc-viz .cyc-ring { stroke:var(--gold); animation:none; stroke-dasharray:3 8; }
+
+  /* ---- new layout ---- */
+  .st { display:grid; grid-template-columns:34rem 1fr; gap:3rem; height:44rem; align-items:stretch; }
+  .pan { position:relative; display:flex; flex-direction:column; padding:2.6rem 2.8rem; border-radius:1.8rem; overflow:hidden; color:#0a0a0a; background:linear-gradient(160deg,#ffd13d,#f2a900); }
+  .pan::after { content:""; position:absolute; right:-9rem; top:-9rem; width:22rem; height:22rem; border-radius:50%; border:2.4rem solid rgba(10,10,10,.07); }
+  .pan .big { font:italic 800 11rem/.8 var(--display); color:#0a0a0a; }
+  .pan h2 { color:#0a0a0a !important; font-size:3.8rem; overflow-wrap:normal; margin:1rem 0 1rem; line-height:.95; }
+  .pan p { font-size:1.55rem; line-height:1.4; font-weight:600; color:rgba(10,10,10,.82); max-width:26rem; }
+  .pan .art { margin-top:auto; align-self:flex-end; width:10rem; height:10rem; border-radius:50%; display:grid; place-items:center; background:#0a0a0a; color:var(--gold); box-shadow:0 0 0 1.1rem rgba(10,10,10,.12), 0 0 0 2.4rem rgba(10,10,10,.06); margin-right:2.4rem; margin-bottom:2.4rem; }
+  .pan .art svg { width:4.8rem; height:4.8rem; stroke-width:1.6; }
+  .pan.cy h2 { font-size:3.5rem; overflow-wrap:normal; }
+  .cring { width:29rem; margin:auto; display:block; overflow:visible; }
+  .cring .cn { font:italic 800 24px var(--display); fill:var(--gold); }
+  .cring .cl { font:italic 800 21px var(--display); fill:#0a0a0a; text-transform:uppercase; letter-spacing:.02em; }
+  .steps { list-style:none; display:grid; grid-template-rows:repeat(5,1fr); gap:.9rem; }
+  .stp { display:grid; grid-template-columns:5.4rem 1fr; align-items:center; gap:1.4rem; padding:0 2rem; background:var(--surface); border:1px solid var(--line); border-radius:1.2rem; transition:border-color .3s, background .3s; }
+  .stp:hover { border-color:var(--gold); background:#191b20; }
+  .stp i { display:grid; place-items:center; width:4.4rem; height:4.4rem; border:2px solid var(--gold); border-radius:50%; font:italic 800 2.2rem/1 var(--display); color:var(--gold); }
+  .stp h3 { font-size:2.15rem; line-height:1.05; }
+  .stp p { margin-top:.3rem; font-size:1.3rem; line-height:1.35; color:var(--muted); }
+  .ov-h { display:flex; align-items:center; justify-content:space-between; gap:3rem; }
+  .ov-h h2 { font-size:4.8rem; margin:0; }
+  .ov-h img { height:9rem; width:auto; }
+  .tl { position:relative; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:1.4rem; margin-top:4rem; }
+  .tl::before { content:""; position:absolute; left:3rem; right:3rem; top:3.2rem; height:3px; background:linear-gradient(90deg,var(--gold),var(--accent)); }
+  .tc { position:relative; }
+  .nd { position:relative; display:grid; place-items:center; width:6.4rem; height:6.4rem; border-radius:50%; background:var(--gold); color:#0a0a0a; font:italic 800 2.8rem var(--display); box-shadow:0 0 0 .9rem var(--bg); }
+  .tc.last .nd { background:var(--accent); color:#fff; }
+  .cd { margin-top:1.8rem; padding:1.8rem 1.8rem 2rem; min-height:17rem; background:var(--surface); border:1px solid var(--line); border-top:3px solid var(--gold); border-radius:1.2rem; }
+  .tc.last .cd { border-top-color:var(--accent); }
+  .cd h3 { font-size:2rem; margin-bottom:.7rem; }
+  .cd p { font-size:1.35rem; line-height:1.45; color:var(--muted); }
+
+  .logo { display:flex; align-items:center; gap:1.6rem; margin-bottom:2rem; }
+  .logo img { height:8.5rem; width:auto; display:block; }
+  .logo b { font:italic 800 3.8rem/1 var(--display); text-transform:uppercase; letter-spacing:.03em; color:var(--text); }
+  .logo em { font-style:italic; color:var(--gold); }
+  .ov-t { font-size:4.4rem; margin:0; white-space:nowrap; }
+  .tl { margin-top:3.5rem !important; }
+  .cd { min-height:15rem !important; }
 </style>
 </head>
 <body>
@@ -720,64 +804,15 @@
 <main class="deck" id="deck">
 
   <!-- 01 · Introduction -->
-  <section class="slide" data-title="Introduction">
-    <div class="ghost"></div>
-    <div class="wrap intro">
-      <div>
-        <div class="eyebrow a left" style="--d:.15s">Introducing</div>
-        <h1><span class="a up blur" style="--d:.35s;display:block">Time To</span><span class="shine a up blur" style="--d:.55s;display:block">Fit India</span></h1>
-        <p class="tag a up" style="--d:.85s">Your fitness. Your goals. Our guidance.</p>
-        <p class="tag2 a up" style="--d:1s">A better you starts here.</p>
-        <div class="pills">
-          <span class="pill a zoom" style="--d:1.15s"><i></i>Personalised Fitness Coaching</span>
-          <span class="pill a zoom" style="--d:1.25s"><i></i>Structured Workouts</span>
-          <span class="pill a zoom" style="--d:1.35s"><i></i>Nutrition Guidance</span>
-          <span class="pill a zoom" style="--d:1.45s"><i></i>Sustainable Lifestyle</span>
-        </div>
-        <p class="lead a up" style="--d:1.6s"><strong>TIME TO FIT INDIA</strong> is a fitness coaching brand that helps individuals work towards their fitness goals through personalised training, structured workout plans, practical nutrition guidance and sustainable lifestyle habits.</p>
-        <p class="lead a up" style="--d:1.75s">We don’t believe in one plan for everyone. We believe every individual deserves the right guidance for their own fitness journey.</p>
-        <button type="button" class="btn a up" style="--d:2s" data-next>Let’s begin your fitness journey <svg class="v-ico"><use href="#ic-arrow" /></svg></button>
-      </div>
-      <div class="orbit a zoom" style="--d:.4s">
-        <div class="o-ring r1"></div><div class="o-ring r2"></div><div class="o-ring r3"></div>
-        <div class="core"><div class="emblem"><div class="ring"></div><div class="pulse"></div><img src="Time%20to%20Fit%20India%20Gold%20Emblem.png" alt="Time To Fit India emblem" /></div></div>
-        <div class="nodes"><div class="arm" style="--a:0deg"><div class="node"><div class="node-in"><span class="disc"><svg class="v-ico"><use href="#ic-user" /></svg></span><b>Coaching</b></div></div></div><div class="arm" style="--a:90deg"><div class="node"><div class="node-in"><span class="disc red"><svg class="v-ico"><use href="#ic-dumb" /></svg></span><b>Workouts</b></div></div></div><div class="arm" style="--a:180deg"><div class="node"><div class="node-in"><span class="disc"><svg class="v-ico"><use href="#ic-plate" /></svg></span><b>Nutrition</b></div></div></div><div class="arm" style="--a:270deg"><div class="node"><div class="node-in"><span class="disc red"><svg class="v-ico"><use href="#ic-heart" /></svg></span><b>Lifestyle</b></div></div></div></div>
-        <div class="badge"><b>1-on-1</b><span>Personal guidance</span></div>
-      </div>
+  <section class="slide" data-title="Our process">
+    <div class="wrap ov">
+      <div class="logo a left" style="--d:.1s"><img src="Time%20to%20Fit%20India%20Gold%20Emblem.png" alt="Time To Fit India logo" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='logo/logo.webp'}else{this.remove()}" /><b>Time To <em>Fit</em> India</b></div>
+      <h2 class="ov-t a up" style="--d:.25s">Our <span class="shine">5-stage</span> fitness process</h2>
+      <div class="tl"><div class="tc a up" style="--d:0.5s"><span class="nd">01</span><div class="cd"><h3>Understand</h3><p>Personal details, lifestyle, readiness, health and goals.</p></div></div><div class="tc a up" style="--d:0.62s"><span class="nd">02</span><div class="cd"><h3>Assess</h3><p>Body, cardio, strength, mobility and posture.</p></div></div><div class="tc a up" style="--d:0.74s"><span class="nd">03</span><div class="cd"><h3>Plan</h3><p>Review findings, set priorities, build workouts and nutrition.</p></div></div><div class="tc a up" style="--d:0.86s"><span class="nd">04</span><div class="cd"><h3>Train</h3><p>Check-in, activation, training, core and cool-down.</p></div></div><div class="tc a up last" style="--d:0.98s"><span class="nd">05</span><div class="cd"><h3>Progress</h3><p>Track, reassess, review, adjust and set new goals.</p></div></div></div>
     </div>
   </section>
 
   <!-- 02 · What are you looking to achieve? -->
-  <section class="slide" data-title="Your goals">
-    <div class="ghost"></div>
-    <div class="wrap">
-      <div class="eyebrow a left" style="--d:.2s">Your goal</div>
-      <h2 class="a up" style="--d:.3s">What are you looking <span class="shine">to achieve?</span></h2>
-      <p class="sub a up" style="--d:.45s">Every fitness journey starts with a goal.</p>
-      <div class="goals">
-        <div class="photo-wrap a left" style="--d:.5s">
-          <div class="viz"><div class="target"><i></i><i></i><i></i><i></i><span class="arrow"><b></b></span></div>
-            <span class="chip" style="left:1.4rem;top:1.4rem;--k:1s"><svg class="v-ico"><use href="#ic-target" /></svg> Your goal</span>
-            <span class="chip red" style="right:1.4rem;bottom:1.4rem;--k:1.3s"><svg class="v-ico"><use href="#ic-flag" /></svg> Our starting point</span>
-          </div>
-        </div>
-        <div class="goal-grid">
-          <div class="goal a zoom" style="--d:.6s"><em class="gn">01</em><span><svg class="v-ico"><use href="#ic-scale" /></svg></span><h3>Weight Management</h3></div>
-          <div class="goal a zoom" style="--d:.7s"><em class="gn">02</em><span><svg class="v-ico"><use href="#ic-muscle" /></svg></span><h3>Muscle Building</h3></div>
-          <div class="goal a zoom" style="--d:.8s"><em class="gn">03</em><span><svg class="v-ico"><use href="#ic-kettle" /></svg></span><h3>Strength &amp; Fitness</h3></div>
-          <div class="goal a zoom" style="--d:.9s"><em class="gn">04</em><span><svg class="v-ico"><use href="#ic-heartpulse" /></svg></span><h3>Improving Stamina</h3></div>
-          <div class="goal a zoom" style="--d:1s"><em class="gn">05</em><span><svg class="v-ico"><use href="#ic-move" /></svg></span><h3>Flexibility &amp; Mobility</h3></div>
-          <div class="goal a zoom" style="--d:1.1s"><em class="gn">06</em><span><svg class="v-ico"><use href="#ic-apple" /></svg></span><h3>Healthy Lifestyle</h3></div>
-        </div>
-      </div>
-      <div class="goals-foot a up" style="--d:1.35s">
-        <div class="band"><svg class="v-ico"><use href="#ic-flag" /></svg><span>Your goal is <span class="y">our starting point.</span></span></div>
-        <p>We understand your needs and guide you towards a fitness approach that suits your goals, abilities and lifestyle.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 · One goal. One team. One journey. -->
   <section class="slide" data-title="One team">
     <div class="team-bg"><i></i><i></i><i></i></div>
     <div class="ghost"></div>
@@ -817,126 +852,76 @@
     </div>
   </section>
 
+  <!-- 03 · One goal. One team. One journey. -->
+  <section class="slide" data-title="Understand">
+    <div class="wrap st">
+      <div class="pan a left" style="--d:.15s">
+        <div class="big">01</div>
+        <h2>Understand</h2>
+        <p>Before we build your fitness plan, we take the time to understand you.</p>
+        <div class="art"><svg class="v-ico"><use href="#ic-user" /></svg></div>
+      </div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Personal Information</h3><p>Understand your basic details.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Lifestyle &amp; Daily Routine</h3><p>Understand your work, sleep, stress and daily habits.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Physical Activity Readiness (PAR-Q+)</h3><p>Understand your readiness for exercise.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Health Background</h3><p>Understand your health conditions and physical limitations.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Fitness Goal Setting</h3><p>Understand your expectations and fitness goals.</p></div></li></ol>
+    </div>
+  </section>
+
   <!-- 04 · Understanding you -->
-  <section class="slide" data-title="Understanding you">
-    <div class="ghost"></div>
-    <div class="wrap lay">
-      <div class="lay-l">
-        <div class="eyebrow a left" style="--d:.2s">Understanding you</div>
-        <h2 class="a up" style="--d:.3s">Every individual is <span class="shine">different.</span></h2>
-        <p class="lead a up" style="--d:.45s">Your fitness journey should be designed around you, not the other way around.</p>
-        <div class="photo-wrap a up" style="--d:.6s"><div class="viz scan-viz"><div class="beam"></div><span class="ring-spin"></span><span class="ring-pulse"></span><span class="disc"><svg class="v-ico"><use href="#ic-user" /></svg></span><span class="chip" style="left:1.2rem;top:1.2rem;--k:.9s"><svg class="v-ico"><use href="#ic-target" /></svg> Goals</span><span class="chip red" style="right:1.2rem;top:1.6rem;--k:1.05s"><svg class="v-ico"><use href="#ic-chart" /></svg> Fitness level</span><span class="chip" style="left:1.6rem;bottom:4.6rem;--k:1.2s"><svg class="v-ico"><use href="#ic-calendar" /></svg> Lifestyle</span><span class="chip red" style="right:1.4rem;bottom:5rem;--k:1.35s"><svg class="v-ico"><use href="#ic-plate" /></svg> Food habits</span><span class="chip" style="left:50%;bottom:1rem;margin-left:-4.6rem;--k:1.5s"><svg class="v-ico"><use href="#ic-heartpulse" /></svg> Your needs</span></div></div>
+  <section class="slide" data-title="Assess">
+    <div class="wrap st">
+      <div class="pan a left" style="--d:.15s">
+        <div class="big">02</div>
+        <h2>Assess</h2>
+        <p>Know your starting point. Build a stronger foundation.</p>
+        <div class="art"><svg class="v-ico"><use href="#ic-chart" /></svg></div>
       </div>
-      <div class="lay-r">
-        <h4 class="list-h a up" style="--d:.5s">We take time to understand:</h4>
-        <ol class="items">
-          <li class="item a right" style="--d:.6s"><span class="ic"><svg class="v-ico"><use href="#ic-target" /></svg></span><div><h3>Your Fitness Goals</h3><p>What you want to achieve and why it matters to you.</p></div><em class="no">01</em></li>
-          <li class="item a right" style="--d:.7s"><span class="ic"><svg class="v-ico"><use href="#ic-chart" /></svg></span><div><h3>Your Current Fitness Level</h3><p>Your present abilities, strengths and limitations.</p></div><em class="no">02</em></li>
-          <li class="item a right" style="--d:.8s"><span class="ic"><svg class="v-ico"><use href="#ic-calendar" /></svg></span><div><h3>Your Daily Lifestyle</h3><p>Your daily routine, work schedule and available time.</p></div><em class="no">03</em></li>
-          <li class="item a right" style="--d:.9s"><span class="ic"><svg class="v-ico"><use href="#ic-plate" /></svg></span><div><h3>Your Food Habits</h3><p>Your regular eating patterns and nutrition preferences.</p></div><em class="no">04</em></li>
-          <li class="item a right" style="--d:1s"><span class="ic"><svg class="v-ico"><use href="#ic-heartpulse" /></svg></span><div><h3>Your Individual Needs</h3><p>Your fitness experience, limitations and specific requirements.</p></div><em class="no">05</em></li>
-        </ol>
-        <div class="band a up" style="--d:1.2s"><svg class="v-ico"><use href="#ic-check" /></svg><span>First, we understand. <span class="y">Then, we plan.</span></span></div>
-      </div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Body Composition &amp; Measurements</h3><p>Assess height, weight, body composition and body measurements.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Cardiovascular Fitness</h3><p>Evaluate cardiovascular endurance and stamina.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Muscular Fitness</h3><p>Evaluate muscular strength and endurance.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Mobility &amp; Flexibility</h3><p>Evaluate joint mobility, flexibility and movement capacity.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Body Alignment &amp; Posture</h3><p>Identify postural imbalances and movement patterns to guide appropriate corrective exercises.</p></div></li></ol>
     </div>
   </section>
 
   <!-- 05 · Your fitness assessment -->
-  <section class="slide" data-title="Assessment">
-    <div class="ghost"></div>
-    <div class="wrap lay">
-      <div class="lay-l">
-        <div class="eyebrow a left" style="--d:.2s">Your fitness assessment</div>
-        <h2 class="a up" style="--d:.3s">Know where you start. <span class="shine">Plan where you want to go.</span></h2>
-        <p class="lead a up" style="--d:.45s">Before starting your fitness programme, we evaluate your current fitness level to understand your starting point.</p>
-        <div class="photo-wrap a up" style="--d:.6s"><div class="viz gauges"><div class="beam"></div><div class="gauge" style="--off:44;--k:0.80s"><svg viewBox="0 0 64 64"><circle class="t" cx="32" cy="32" r="28" /><circle class="b" cx="32" cy="32" r="28" /></svg><em><svg class="v-ico"><use href="#ic-scales" /></svg></em><b>Body</b></div><div class="gauge" style="--off:62;--k:1.00s"><svg viewBox="0 0 64 64"><circle class="t" cx="32" cy="32" r="28" /><circle class="b" cx="32" cy="32" r="28" /></svg><em><svg class="v-ico"><use href="#ic-dumb" /></svg></em><b>Strength</b></div><div class="gauge" style="--off:80;--k:1.20s"><svg viewBox="0 0 64 64"><circle class="t" cx="32" cy="32" r="28" /><circle class="b" cx="32" cy="32" r="28" /></svg><em><svg class="v-ico"><use href="#ic-heartpulse" /></svg></em><b>Stamina</b></div><div class="gauge" style="--off:56;--k:1.40s"><svg viewBox="0 0 64 64"><circle class="t" cx="32" cy="32" r="28" /><circle class="b" cx="32" cy="32" r="28" /></svg><em><svg class="v-ico"><use href="#ic-move" /></svg></em><b>Mobility</b></div></div></div>
+  <section class="slide" data-title="Plan">
+    <div class="wrap st">
+      <div class="pan a left" style="--d:.15s">
+        <div class="big">03</div>
+        <h2>Plan</h2>
+        <p>Your goals. Our expertise. One plan built together.</p>
+        <div class="art"><svg class="v-ico"><use href="#ic-calendar" /></svg></div>
       </div>
-      <div class="lay-r">
-        <h4 class="list-h a up" style="--d:.5s">What we assess:</h4>
-        <ol class="items">
-          <li class="item a right" style="--d:.6s"><span class="ic"><svg class="v-ico"><use href="#ic-scales" /></svg></span><div><h3>Body Measurements &amp; Composition</h3><p>Relevant body measurements and available body-composition indicators.</p></div><em class="no">01</em></li>
-          <li class="item a right" style="--d:.7s"><span class="ic"><svg class="v-ico"><use href="#ic-dumb" /></svg></span><div><h3>Strength &amp; Fitness Level</h3><p>Understanding your current strength and exercise capacity.</p></div><em class="no">02</em></li>
-          <li class="item a right" style="--d:.8s"><span class="ic"><svg class="v-ico"><use href="#ic-heartpulse" /></svg></span><div><h3>Endurance &amp; Stamina</h3><p>Evaluating your ability to sustain physical activity.</p></div><em class="no">03</em></li>
-          <li class="item a right" style="--d:.9s"><span class="ic"><svg class="v-ico"><use href="#ic-move" /></svg></span><div><h3>Mobility &amp; Flexibility</h3><p>Understanding your movement, flexibility and mobility.</p></div><em class="no">04</em></li>
-          <li class="item a right" style="--d:1s"><span class="ic"><svg class="v-ico"><use href="#ic-clip" /></svg></span><div><h3>Fitness History &amp; Limitations</h3><p>Reviewing exercise experience, limitations and relevant information shared by you.</p></div><em class="no">05</em></li>
-        </ol>
-        <div class="band a up" style="--d:1.2s"><svg class="v-ico"><use href="#ic-flag" /></svg><span>A clear starting point <span class="y">for a better plan.</span></span></div>
-        <p class="note a up" style="--d:1.3s"><b>Note:</b> Any medical concerns or health-related assessments should be discussed with your treating doctor.</p>
-      </div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Review &amp; Discuss the Findings</h3><p>Go through your personal details, health background and assessment results together.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Define Your Fitness Priorities</h3><p>Discuss your goals, expectations and areas that need improvement.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Build Your Workout Plan</h3><p>Choose suitable exercises based on your fitness level, abilities and goals.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Plan Your Nutrition &amp; Lifestyle</h3><p>Discuss practical nutrition, hydration, sleep and recovery habits.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Finalise Your Personalised Plan</h3><p>Agree on your training schedule, realistic targets and the next steps.</p></div></li></ol>
     </div>
   </section>
 
   <!-- 06 · Your personalised fitness plan -->
-  <section class="slide" data-title="Your plan">
-    <div class="ghost"></div>
-    <div class="wrap lay">
-      <div class="lay-l">
-        <div class="eyebrow a left" style="--d:.2s">Your personalised fitness plan</div>
-        <h2 class="a up" style="--d:.3s">Your plan. Your goals. <span class="shine">Your journey.</span></h2>
-        <p class="sub a up" style="--d:.4s">A personalised approach for every individual.</p>
-        <p class="lead a up" style="--d:.5s">Based on your goals, fitness assessment and lifestyle, we create a fitness plan that works for you.</p>
-        <div class="photo-wrap a up" style="--d:.6s"><div class="viz plan-viz"><div class="ph">Your plan · Week 1 <i>Built around you</i></div><div class="week7"><div class=""><small>Mon</small><span style="--k:0.60s"><svg class="v-ico"><use href="#ic-dumb" /></svg></span><em>Strength</em></div><div class="c"><small>Tue</small><span style="--k:0.75s"><svg class="v-ico"><use href="#ic-walk" /></svg></span><em>Cardio</em></div><div class="m"><small>Wed</small><span style="--k:0.90s"><svg class="v-ico"><use href="#ic-move" /></svg></span><em>Mobility</em></div><div class=""><small>Thu</small><span style="--k:1.05s"><svg class="v-ico"><use href="#ic-dumb" /></svg></span><em>Strength</em></div><div class="c"><small>Fri</small><span style="--k:1.20s"><svg class="v-ico"><use href="#ic-walk" /></svg></span><em>Cardio</em></div><div class=""><small>Sat</small><span style="--k:1.35s"><svg class="v-ico"><use href="#ic-plate" /></svg></span><em>Nutrition</em></div><div class="r"><small>Sun</small><span style="--k:1.50s"><svg class="v-ico"><use href="#ic-moon" /></svg></span><em>Rest</em></div></div></div></div>
+  <section class="slide" data-title="Train">
+    <div class="wrap st">
+      <div class="pan a left" style="--d:.15s">
+        <div class="big">04</div>
+        <h2>Train</h2>
+        <p>Build up gradually. Train with purpose. Wind down safely.</p>
+        <div class="art"><svg class="v-ico"><use href="#ic-dumb" /></svg></div>
       </div>
-      <div class="lay-r">
-        <h4 class="list-h a up" style="--d:.5s">Your personalised plan includes:</h4>
-        <ol class="items">
-          <li class="item a right" style="--d:.6s"><span class="ic"><svg class="v-ico"><use href="#ic-dumb" /></svg></span><div><h3>Workout Planning</h3><p>Exercises designed according to your fitness level, goals and abilities.</p></div><em class="no">01</em></li>
-          <li class="item a right" style="--d:.7s"><span class="ic"><svg class="v-ico"><use href="#ic-plate" /></svg></span><div><h3>Nutrition Guidance</h3><p>Practical food guidance based on your goals, food preferences and daily routine.</p></div><em class="no">02</em></li>
-          <li class="item a right" style="--d:.8s"><span class="ic"><svg class="v-ico"><use href="#ic-calendar" /></svg></span><div><h3>Training Schedule</h3><p>A suitable exercise routine that fits into your lifestyle.</p></div><em class="no">03</em></li>
-          <li class="item a right" style="--d:.9s"><span class="ic"><svg class="v-ico"><use href="#ic-video" /></svg></span><div><h3>Exercise Instructions</h3><p>Clear exercise demonstrations and instructions to help you understand movements and techniques.</p></div><em class="no">04</em></li>
-          <li class="item a right" style="--d:1s"><span class="ic"><svg class="v-ico"><use href="#ic-refresh" /></svg></span><div><h3>Plan Adjustments</h3><p>Guidance and suitable modifications as your fitness level and progress change.</p></div><em class="no">05</em></li>
-        </ol>
-        <div class="band a up" style="--d:1.2s"><svg class="v-ico"><use href="#ic-user" /></svg><span>Not a one-size-fits-all plan. <span class="y">A plan built around you.</span></span></div>
-      </div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Daily Check-in &amp; Cardio</h3><p>Understand your daily readiness, then begin with 5–10 minutes of light cardio.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Dynamic Stretching &amp; Activation</h3><p>Prepare your joints and muscles with dynamic stretches and targeted activation exercises.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Personalised Training</h3><p>Build up to your main workout with exercises suited to your goals, fitness level and abilities.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Core &amp; Posture Training</h3><p>Improve core strength, muscle balance and movement control with suitable exercises.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Cool-down &amp; Stretching</h3><p>Gradually reduce the intensity and finish with gentle movements and static stretches.</p></div></li></ol>
     </div>
   </section>
 
   <!-- 07 · Training & guidance -->
-  <section class="slide" data-title="Training">
-    <div class="ghost"></div>
-    <div class="wrap lay">
-      <div class="lay-l">
-        <div class="eyebrow a left" style="--d:.2s">Training &amp; guidance</div>
-        <h2 class="a up" style="--d:.3s">The right guidance makes <span class="shine">every workout count.</span></h2>
-        <p class="lead a up" style="--d:.45s">A good fitness plan needs the right execution, proper guidance and consistent effort.</p>
-        <div class="photo-wrap a up" style="--d:.6s"><div class="viz train-viz"><div class="lift"><span class="ring-spin"></span><span class="disc"><svg class="v-ico"><use href="#ic-dumb" /></svg></span></div><div class="side"><div class="reps-l">Reps</div><div class="reps"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i></div><span class="chip" style="--k:.9s"><svg class="v-ico"><use href="#ic-check" /></svg> Technique</span><span class="chip red" style="--k:1.1s"><svg class="v-ico"><use href="#ic-eye" /></svg> Posture</span><span class="chip" style="--k:1.3s"><svg class="v-ico"><use href="#ic-stairs" /></svg> Progress</span></div></div></div>
+  <section class="slide" data-title="Progress">
+    <div class="wrap st">
+      <div class="pan a left" style="--d:.15s">
+        <div class="big">05</div>
+        <h2>Progress</h2>
+        <p>Track your progress. Refine your plan. Keep moving forward.</p>
+        <div class="art"><svg class="v-ico"><use href="#ic-trend" /></svg></div>
       </div>
-      <div class="lay-r">
-        <h4 class="list-h a up" style="--d:.5s">How we guide your fitness journey:</h4>
-        <ol class="items">
-          <li class="item a right" style="--d:.6s"><span class="ic"><svg class="v-ico"><use href="#ic-user" /></svg></span><div><h3>Professional Trainer Guidance</h3><p>Learn and perform exercises with appropriate trainer support according to your programme.</p></div><em class="no">01</em></li>
-          <li class="item a right" style="--d:.7s"><span class="ic"><svg class="v-ico"><use href="#ic-eye" /></svg></span><div><h3>Correct Exercise Techniques</h3><p>Understand proper movements, posture and exercise techniques.</p></div><em class="no">02</em></li>
-          <li class="item a right" style="--d:.8s"><span class="ic"><svg class="v-ico"><use href="#ic-stairs" /></svg></span><div><h3>Progressive Training</h3><p>Gradually improve your training according to your abilities and progress.</p></div><em class="no">03</em></li>
-          <li class="item a right" style="--d:.9s"><span class="ic"><svg class="v-ico"><use href="#ic-flame" /></svg></span><div><h3>Consistency &amp; Discipline</h3><p>Build a regular exercise routine and stay committed to your goals.</p></div><em class="no">04</em></li>
-          <li class="item a right" style="--d:1s"><span class="ic"><svg class="v-ico"><use href="#ic-chat" /></svg></span><div><h3>Continuous Support</h3><p>Receive guidance, feedback and motivation throughout your programme.</p></div><em class="no">05</em></li>
-        </ol>
-        <div class="band a up" style="--d:1.2s"><svg class="v-ico"><use href="#ic-target" /></svg><span>Don’t just work out. <span class="y">Train with purpose.</span></span></div>
-        <p class="note a up" style="--d:1.3s"><b>Important:</b> Trainer involvement depends on the programme selected. Not every programme includes live trainer supervision.</p>
-      </div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Track Your Training</h3><p>Monitor your workouts, exercise performance, consistency and recovery.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Reassess Your Fitness</h3><p>Review body composition, measurements, strength, endurance, mobility and cardiovascular fitness.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Review Your Lifestyle Habits</h3><p>Monitor your daily activity, nutrition, hydration, sleep and recovery habits.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Review &amp; Improve Your Plan</h3><p>Adjust your exercises, training intensity, workload and recovery based on your progress.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Set New Fitness Goals</h3><p>Recognise your achievements, set realistic new targets and keep moving forward.</p></div></li></ol>
     </div>
   </section>
 
   <!-- 08 · Track your progress -->
-  <section class="slide" data-title="Progress">
-    <div class="ghost"></div>
-    <div class="wrap lay">
-      <div class="lay-l">
-        <div class="eyebrow a left" style="--d:.2s">Track your progress</div>
-        <h2 class="a up" style="--d:.3s">Every step forward <span class="shine">matters.</span></h2>
-        <p class="lead a up" style="--d:.45s">Fitness is not just about where you start. It’s about how you improve along the way.</p>
-        <div class="photo-wrap a up" style="--d:.6s"><div class="viz chart-viz"><svg class="cv" viewBox="0 0 400 140" preserveAspectRatio="none"><line class="gl" x1="0" y1="35" x2="400" y2="35" /><line class="gl" x1="0" y1="70" x2="400" y2="70" /><line class="gl" x1="0" y1="105" x2="400" y2="105" /><path class="ar" fill="url(#vizFill)" d="M0 125 C 60 120, 100 110, 150 95 S 260 60, 300 45 S 370 18, 400 12 L400 140 L0 140 Z" /><path class="ln" pathLength="1" d="M0 125 C 60 120, 100 110, 150 95 S 260 60, 300 45 S 370 18, 400 12" /></svg><div class="bars"><i style="--h:30%;--k:0.20s"></i><i style="--h:38%;--k:0.30s"></i><i style="--h:35%;--k:0.40s"></i><i style="--h:50%;--k:0.50s"></i><i style="--h:58%;--k:0.60s"></i><i style="--h:55%;--k:0.70s"></i><i style="--h:70%;--k:0.80s"></i><i style="--h:78%;--k:0.90s"></i><i style="--h:86%;--k:1.00s"></i><i style="--h:100%;--k:1.10s"></i></div><span class="disc trophy"><svg class="v-ico"><use href="#ic-award" /></svg></span></div></div>
-      </div>
-      <div class="lay-r">
-        <h4 class="list-h a up" style="--d:.5s">How we monitor your progress:</h4>
-        <ol class="items">
-          <li class="item a right" style="--d:.6s"><span class="ic"><svg class="v-ico"><use href="#ic-clip" /></svg></span><div><h3>Regular Progress Reviews</h3><p>Review your fitness journey at planned intervals.</p></div><em class="no">01</em></li>
-          <li class="item a right" style="--d:.7s"><span class="ic"><svg class="v-ico"><use href="#ic-ruler" /></svg></span><div><h3>Body Measurements</h3><p>Monitor relevant changes in body measurements and composition.</p></div><em class="no">02</em></li>
-          <li class="item a right" style="--d:.8s"><span class="ic"><svg class="v-ico"><use href="#ic-trend" /></svg></span><div><h3>Fitness Improvements</h3><p>Track improvements in strength, stamina, mobility and exercise performance.</p></div><em class="no">03</em></li>
-          <li class="item a right" style="--d:.9s"><span class="ic"><svg class="v-ico"><use href="#ic-refresh" /></svg></span><div><h3>Plan Adjustments</h3><p>Make suitable changes to your workout and nutrition guidance based on progress.</p></div><em class="no">04</em></li>
-          <li class="item a right" style="--d:1s"><span class="ic"><svg class="v-ico"><use href="#ic-award" /></svg></span><div><h3>Celebrate Achievements</h3><p>Recognise improvements, build confidence and stay motivated.</p></div><em class="no">05</em></li>
-        </ol>
-        <div class="band a up" style="--d:1.2s"><svg class="v-ico"><use href="#ic-trend" /></svg><span>Small improvements. Consistent effort. <span class="y">Lasting habits.</span></span></div>
-      </div>
+  <section class="slide" data-title="Cycle">
+    <div class="wrap st">
+      <div class="pan cy a left" style="--d:.15s"><h2>Continuous improvement cycle</h2><svg viewBox="-30 0 420 344" class="cring"><circle cx="180" cy="172" r="98" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="180" cy="172" r="52" fill="rgba(10,10,10,.1)"/><svg x="150" y="142" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#ic-refresh"/></svg><circle cx="180.0" cy="74.0" r="24" fill="#0a0a0a"/><text x="180.0" y="82.0" text-anchor="middle" class="cn">1</text><text x="180.0" y="30.0" text-anchor="middle" class="cl">Track</text><circle cx="273.2" cy="141.7" r="24" fill="#0a0a0a"/><text x="273.2" y="149.7" text-anchor="middle" class="cn">2</text><text x="296.8" y="132.3" text-anchor="start" class="cl">Reassess</text><circle cx="237.6" cy="251.3" r="24" fill="#0a0a0a"/><text x="237.6" y="259.3" text-anchor="middle" class="cn">3</text><text x="243.0" y="297.7" text-anchor="start" class="cl">Review</text><circle cx="122.4" cy="251.3" r="24" fill="#0a0a0a"/><text x="122.4" y="259.3" text-anchor="middle" class="cn">4</text><text x="117.0" y="297.7" text-anchor="end" class="cl">Adjust</text><circle cx="86.8" cy="141.7" r="24" fill="#0a0a0a"/><text x="86.8" y="149.7" text-anchor="middle" class="cn">5</text><text x="63.2" y="132.3" text-anchor="end" class="cl">Progress</text></svg></div>
+      <ol class="steps"><li class="stp a right" style="--d:0.5s"><i>1</i><div><h3>Track</h3><p>Know what you are doing.</p></div></li><li class="stp a right" style="--d:0.6s"><i>2</i><div><h3>Reassess</h3><p>Know what has changed.</p></div></li><li class="stp a right" style="--d:0.7s"><i>3</i><div><h3>Review</h3><p>Understand what is helping or holding you back.</p></div></li><li class="stp a right" style="--d:0.8s"><i>4</i><div><h3>Adjust</h3><p>Make the programme better.</p></div></li><li class="stp a right" style="--d:0.9s"><i>5</i><div><h3>Progress</h3><p>Set the next target.</p></div></li></ol>
     </div>
   </section>
 
